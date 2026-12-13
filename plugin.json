@@ -1,0 +1,26 @@
+{
+  "slug": "SGS307",
+  "name": "SGS 307",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS307",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS307",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS307",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS307",
+      "name": "SGS 307",
+      "description": "Quad Control Voltage Processor \u2014 four CV selectors, multipliers and transfer functions, in the Buchla 256e manner, accessible for RackAccess.",
+      "tags": [
+        "Utility",
+        "CV processor"
+      ]
+    }
+  ]
+}
